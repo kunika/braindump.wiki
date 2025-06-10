@@ -1,11 +1,11 @@
 
-## Installation
+## Single user
 
-### Single user
+See the installation and usage guide at https://brew.sh/
 
-Follow the instructions at https://brew.sh/
+<br />
 
-### Multiuser and/or standard (non-admin) user
+## Multiuser and/or standard (non-admin) user
 
 - **Multiuser**: Your device is shared with other users who also need to use Homebrew. [Homebrew does not officially support multiple installations](https://docs.brew.sh/Installation#multiple-installations-unsupported), and installing it for one user will cause permission issues and Homebrew fails to operate for the other users. 
 
@@ -18,7 +18,7 @@ Assumes:
 * An administrator account exists on the device. Or if not, you are able to create it yourself or have it created by your IT department.
 * You (and the other users) are able to log into the administrator's account.
 
-#### Installation
+### Installation
 
 1. Log into your (or the standard user's) account.
 
@@ -106,7 +106,7 @@ Assumes:
 
    This should print example usage and other useful commands.
 
-#### Usage
+### Usage
 
 Updating Homebrew and installing/upgrading formulas/casks require `sudo` previledges and so you will need to switch to the administrator user to perform them, but otherwise you should be able to use Homebrew as a standard user.
 
