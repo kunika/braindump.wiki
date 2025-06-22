@@ -27,7 +27,7 @@ See https://learn.pimoroni.com/article/getting-started-with-fan-shim
 1. Install the automatic script.
 
    ```
-   cd example
+   cd examples
    sudo ./install-service.sh --on-threshold 65 --off-threshold 55 --delay 2
    ```
    This installer will run the automatic script in the background, and it should even start running again if you shutdown and boot up again, or reboot.
