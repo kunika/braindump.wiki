@@ -128,12 +128,6 @@ Updating Homebrew and installing/upgrading formulas/casks require `sudo` previle
    brew update
    ```
 
-   List packages pending upgrade:
-
-   ```
-   brew outdated
-   ```
-
 1. Install formula/cask e.g.
 
    ```
