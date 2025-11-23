@@ -165,3 +165,8 @@ Updating Homebrew and installing/upgrading formulas/casks require `sudo` previle
    ```
    wget --help
    ```
+
+## Documentation
+
+* [Homebrew Documentation](https://docs.brew.sh/)
+* [Command Documentation](https://docs.brew.sh/Manpage)
